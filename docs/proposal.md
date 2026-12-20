@@ -2,13 +2,12 @@
 
 ## Project title
 
-**ConfigWarden: An Offline Static Security Analyzer for Model Context Protocol (MCP) Client Configurations** (working name; check that the name is free before publishing)
+**ConfigWarden: An Offline Static Security Analyzer for Model Context Protocol (MCP) Client Configurations**
 
 | Item | Details |
 |---|---|
 | Course | Capstone Project (CP 2026), 6B06102 Software Engineering |
-| Team members | Alibek [surname] (individual project; edit if this changes) |
-| Supervisor | [supervisor name, to be filled in] |
+| Student | Turarbek Marat (individual project) |
 | Project type | Software engineering project with a research component (tool and empirical evaluation) |
 
 ## Project description
@@ -27,7 +26,7 @@ MCP was introduced at the end of 2024 as an open protocol for connecting AI appl
 
 Configuration files matter because they decide *which* servers are trusted and *how much* power they get. OWASP lists "Excessive Agency" (excessive functionality, permissions and autonomy) as a top-10 risk for LLM applications [5]. The official MCP security best-practices document and the OWASP MCP cheat sheet both stress least privilege, local binding and careful handling of credentials [6], [7]. Older software engineering research also shows that developers often leak secrets in public repositories [8], and that configuration-as-code files contain recurring security smells that a simple static linter can find [9]. MCP configuration files combine both risks: they are configuration-as-code, and they very often contain API tokens.
 
-**Personal motivation.** The author is interested in cybersecurity, AI agents and developer tools, and uses MCP-enabled tools in daily work. This makes the problem easy to explain and defend. (If the author already has related work, for example the ROVLIQ project, it must be declared in the prior-work snapshot; see the charter.)
+**Personal motivation.** The author is interested in cybersecurity, AI agents and developer tools, and uses MCP-enabled tools in daily work. This makes the problem easy to explain and defend.
 
 ## Target users
 
@@ -155,4 +154,4 @@ Three independent kinds of evidence will be used. The assignment allows intervie
 **Evidence to store in the repository:** an anonymised summary (`docs/interviews/summary.md`) and the question guide. Raw notes stay private.
 
 
-*Numbers in square brackets refer to [references.md](references.md).*
+Numbers in square brackets refer to [references.md](references.md).

@@ -94,4 +94,4 @@ The technology choices follow from the requirements: offline and non-executing (
 | Deployment | PyPI (or GitHub release), GitHub Action; no server needed |
 
 
-*Numbers in square brackets refer to [references.md](references.md).*
+Numbers in square brackets refer to [references.md](references.md).

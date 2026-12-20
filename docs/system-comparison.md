@@ -42,4 +42,4 @@ Five real systems were selected. Three are MCP-specific scanners from industry a
 No single existing tool checks the *client configuration* for hygiene problems (secrets, pinning, transport, privileges, launch commands) **while never executing anything and never uploading anything**, and none reports measured accuracy for this task. ConfigWarden is designed to **complement** these tools, not replace them. It is a cheap first gate in CI and on developer machines, after which teams can run deeper server-side or LLM-based scanners if they wish. This complementary positioning is stated honestly, because the LLM-based tools will likely detect sophisticated poisoning better than static heuristics.
 
 
-*Numbers in square brackets refer to [references.md](references.md).*
+Numbers in square brackets refer to [references.md](references.md).

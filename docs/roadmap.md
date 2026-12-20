@@ -42,32 +42,32 @@ Effort is about 15 hours per week. The hours are estimates for planning; actual 
 
 # Task Board
 
-Columns: **Backlog → To Do (this week) → In Progress → Review → Done**. Implement as a GitHub Projects board; each card is a GitHub issue with labels `research`, `docs`, `dev`, `test`, `eval`, `ux` and a milestone (M1–M4). Owner for all cards is Alibek unless noted.
+Columns: **Backlog → To Do (this week) → In Progress → Review → Done**. Implement as a GitHub Projects board; each card is a GitHub issue with labels `research`, `docs`, `dev`, `test`, `eval`, `ux` and a milestone (M1–M4). Owner for all cards is Turarbek Marat unless noted.
 
 | ID | Task | Label | Milestone | Estimate (h) | Owner | Initial column |
 |---|---|---|---|---|---|---|
-| T01 | Create repository, README, docs skeleton, licence (MIT or Apache-2.0) | docs | M1 | 1 | Alibek | Done after you do it |
-| T02 | Add Gitleaks pre-commit hook and `.gitignore` for the project's own repository | dev | M1 | 1 | Alibek | To Do |
-| T03 | Verify every reference in `literature-review.md` (open each DOI/URL) | research | M1 | 2 | Alibek | To Do |
-| T04 | Recruit 5–7 interview participants; send consent text | research | M1 | 1 | Alibek | To Do |
-| T05 | Conduct and summarise 3–5 interviews | research | M1 | 5 | Alibek | To Do |
-| T06 | Pilot GitHub search for MCP configuration files; count smells (counts only) | research | M1 | 4 | Alibek | To Do |
-| T07 | Agree MVP and success criteria with supervisor; record approval | docs | M1 | 1 | Alibek + supervisor | To Do |
-| T08 | Finalise PA1 report and create tag `pa1` | docs | M1 | 2 | Alibek | To Do |
-| T09 | Verify client config formats and file locations from official docs | research | M2 | 2 | Alibek | Backlog |
-| T10 | Architecture diagram and ADRs for technology decisions | docs | M2 | 3 | Alibek | Backlog |
-| T11 | Parsers with line mapping + tests | dev | M2 | 6 | Alibek | Backlog |
-| T12 | Rules CW001–CW007 + tests | dev | M2 | 16 | Alibek | Backlog |
-| T13 | SARIF and JSON reporters + schema test | dev | M2 | 5 | Alibek | Backlog |
-| T14 | Tool-list rules CW009–CW011 + tests | dev | M2 | 8 | Alibek | Backlog |
-| T15 | GitHub Action + demo repository | dev | M2 | 4 | Alibek | Backlog |
-| T16 | Benchmark collection + redaction script | eval | M3 | 6 | Alibek | Backlog |
-| T17 | Labeling guide; label benchmark; second-rater subset | eval | M3 | 8 | Alibek + second rater | Backlog |
-| T18 | Evaluation harness + baseline runs | eval | M3 | 6 | Alibek | Backlog |
-| T19 | Safety and performance tests | test | M3 | 3 | Alibek | Backlog |
-| T20 | Usability sessions + SUS analysis | ux | M3 | 6 | Alibek | Backlog |
-| T21 | Final evaluation and report | docs | M4 | 10 | Alibek | Backlog |
-| T22 | Presentation and demo video | docs | M4 | 6 | Alibek | Backlog |
+| T01 | Create repository, README, docs skeleton, licence (MIT) | docs | M1 | 1 | Turarbek Marat | Done |
+| T02 | Add Gitleaks pre-commit hook and `.gitignore` for the project's own repository | dev | M1 | 1 | Turarbek Marat | To Do |
+| T03 | Verify every reference in `literature-review.md` (open each DOI/URL) | research | M1 | 2 | Turarbek Marat | To Do |
+| T04 | Recruit 5–7 interview participants; send consent text | research | M1 | 1 | Turarbek Marat | To Do |
+| T05 | Conduct and summarise 3–5 interviews | research | M1 | 5 | Turarbek Marat | To Do |
+| T06 | Pilot GitHub search for MCP configuration files; count smells (counts only) | research | M1 | 4 | Turarbek Marat | To Do |
+| T07 | Agree MVP and success criteria with supervisor; record approval | docs | M1 | 1 | Turarbek Marat + supervisor | To Do |
+| T08 | Finalise PA1 report and create tag `pa1` | docs | M1 | 2 | Turarbek Marat | To Do |
+| T09 | Verify client config formats and file locations from official docs | research | M2 | 2 | Turarbek Marat | Backlog |
+| T10 | Architecture diagram and ADRs for technology decisions | docs | M2 | 3 | Turarbek Marat | Backlog |
+| T11 | Parsers with line mapping + tests | dev | M2 | 6 | Turarbek Marat | Backlog |
+| T12 | Rules CW001–CW007 + tests | dev | M2 | 16 | Turarbek Marat | Backlog |
+| T13 | SARIF and JSON reporters + schema test | dev | M2 | 5 | Turarbek Marat | Backlog |
+| T14 | Tool-list rules CW009–CW011 + tests | dev | M2 | 8 | Turarbek Marat | Backlog |
+| T15 | GitHub Action + demo repository | dev | M2 | 4 | Turarbek Marat | Backlog |
+| T16 | Benchmark collection + redaction script | eval | M3 | 6 | Turarbek Marat | Backlog |
+| T17 | Labeling guide; label benchmark; second-rater subset | eval | M3 | 8 | Turarbek Marat + second rater | Backlog |
+| T18 | Evaluation harness + baseline runs | eval | M3 | 6 | Turarbek Marat | Backlog |
+| T19 | Safety and performance tests | test | M3 | 3 | Turarbek Marat | Backlog |
+| T20 | Usability sessions + SUS analysis | ux | M3 | 6 | Turarbek Marat | Backlog |
+| T21 | Final evaluation and report | docs | M4 | 10 | Turarbek Marat | Backlog |
+| T22 | Presentation and demo video | docs | M4 | 6 | Turarbek Marat | Backlog |
 
 
-*Numbers in square brackets refer to [references.md](references.md).*
+Numbers in square brackets refer to [references.md](references.md).

@@ -70,4 +70,4 @@ If a target is not met, the result is still reported, with an analysis of why (f
 7. **Threats to validity**: label bias (mitigated by a second rater), synthetic data being too easy (mitigated by reporting real and synthetic results separately), and a small sample (reported as a limitation).
 
 
-*Numbers in square brackets refer to [references.md](references.md).*
+Numbers in square brackets refer to [references.md](references.md).

@@ -31,4 +31,4 @@ Twelve candidate topics were generated and scored from 1 (weak) to 5 (strong) on
 Topic 2 (secret detector with ML filter) was the runner-up. It was rejected because secret detection is already crowded, and published tools and benchmarks make any differentiation small. In this project, secret detection becomes one rule inside topic 1.
 
 
-*Numbers in square brackets refer to [references.md](references.md).*
+Numbers in square brackets refer to [references.md](references.md).

@@ -81,4 +81,4 @@ Chess and McGraw [21] explain why static analysis is valuable for security: it r
 **Limitation we accept:** static, offline analysis cannot detect behaviour that appears only at run time, such as malicious tool *outputs* [13] or "rug-pull" changes after installation. The project does not claim to replace runtime defences.
 
 
-*Numbers in square brackets refer to [references.md](references.md).*
+Numbers in square brackets refer to [references.md](references.md).

@@ -43,4 +43,4 @@ Priority uses MoSCoW: **M** = must, **S** = should, **C** = could. "Source" trac
 - As a researcher, I want to rerun the evaluation with one command so that the results can be reproduced.
 
 
-*Numbers in square brackets refer to [references.md](references.md).*
+Numbers in square brackets refer to [references.md](references.md).

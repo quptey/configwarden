@@ -5,8 +5,7 @@
 | Project | ConfigWarden: an offline static security analyzer for MCP client configurations |
 | Course | Capstone Project (CP 2026), 6B06102 Software Engineering |
 | Type | Individual project (update if a team is formed) |
-| Student | Alibek [surname], [student ID], [group] |
-| Supervisor | [name] |
+| Student | Turarbek Marat |
 | Duration / effort | 10 weeks, 150 hours |
 | Repository | https://github.com/quptey/configwarden ; PA1 tag: `pa1` (to be created after final edits) |
 
@@ -33,7 +32,7 @@ S1–S10 in `scope.md`. The key ones: ≥10 rules; ≥150 labeled files with kap
 
 ## Agreed MVP
 
-`configwarden scan <path>` detects CW001, CW003, CW004, CW005, CW006 and CW009 in Claude Desktop, Cursor and VS Code configurations, with explanations and fixes, in console and SARIF; it runs as a GitHub Action on a demo repository. Due end of Week 6. *To be confirmed with the supervisor (signature or email).*
+`configwarden scan <path>` detects CW001, CW003, CW004, CW005, CW006 and CW009 in Claude Desktop, Cursor and VS Code configurations, with explanations and fixes, in console and SARIF; it runs as a GitHub Action on a demo repository. Due end of Week 6. To be confirmed with the supervisor.
 
 ## Prior-work snapshot
 
@@ -43,7 +42,7 @@ S1–S10 in `scope.md`. The key ones: ≥10 rules; ≥150 labeled files with kap
 | MCP scanners | Snyk Agent Scan [14], Cisco MCP Scanner [11], McpSafetyScanner [19], mcp-sec-audit [12] | Adds an offline, non-executing, client-config-focused and *evaluated* tool |
 | Configuration smells | SLIC for IaC [9] | Reuses the catalog → linter → prevalence → validation method |
 | Secret detection | Gitleaks [10]; SecretBench and tool comparison [20], [15] | Context-aware secret rule; benchmark-based evaluation |
-| Author's own prior work | **To declare:** any existing code, designs or documents from the author's ROVLIQ project or other work on AI-agent configuration security. If none is reused, state "none". | Only work done during the course is assessed; reused material must be listed and attributed |
+| Author's own prior work | No earlier code is reused. All code is written during the course. | Only work done during the course is assessed |
 
 ## Individual responsibilities
 
@@ -67,4 +66,4 @@ Individual project: the author is responsible for all roles (requirements, archi
 | Participants not available for interviews | Medium | Medium | Recruit 7 to get 5; data analysis as main evidence |
 
 
-*Numbers in square brackets refer to [references.md](references.md).*
+Numbers in square brackets refer to [references.md](references.md).

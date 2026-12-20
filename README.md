@@ -66,4 +66,4 @@ No real secrets or personal data are committed. Public configuration files in th
 
 ## Author
 
-Alibek [surname]. Supervisor: [name]. Licence: [MIT / Apache-2.0].
+Turarbek Marat. Licence: MIT.
